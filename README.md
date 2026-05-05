@@ -2,7 +2,6 @@
 <p>
   <strong>Software Developer</strong> · Open Source Contributor · Cloud Native Enthusiast<br/>
   Passionate about building reliable, cloud-native systems and contributing to the open source ecosystem.<br/>
-  Actively contributing to <strong>CNCF projects</strong> and pursuing <strong>LFX Mentorship</strong> opportunities.
 </p>
 
 ---
@@ -43,7 +42,6 @@
 ![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
 ![gRPC](https://img.shields.io/badge/-gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
 ![REST](https://img.shields.io/badge/-REST-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
 ![WebSockets](https://img.shields.io/badge/-WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
 
 ---
